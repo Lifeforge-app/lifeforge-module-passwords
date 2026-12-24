@@ -3,9 +3,7 @@
   <h1>Passwords</h1>
   <p><strong>Protect your secrets, sometimes even from yourself.</strong></p>
   <p>
-    <img alt="LifeForge module" src="https://img.shields.io/badge/LIFEFORGE-MODULE-A9D066?style=for-the-badge&labelColor=181818" />
     <img alt="Category: Confidential" src="https://img.shields.io/badge/CATEGORY-CONFIDENTIAL-A9D066?style=for-the-badge&labelColor=181818" />
-    <img alt="Encrypted vault with AES-256-GCM" src="https://img.shields.io/badge/ENCRYPTED%20VAULT-AES--256--GCM-A9D066?style=for-the-badge&labelColor=181818" />
     <img alt="4 languages supported" src="https://img.shields.io/badge/I18N-4%20LANGUAGES-A9D066?style=for-the-badge&labelColor=181818" />
   </p>
   <p>
